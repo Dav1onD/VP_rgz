@@ -1,0 +1,11 @@
+<RCC>
+  <qresource prefix="/qt/qml/TravelAgency/">
+    <file alias="qml/Main.qml">C:/Users/david/OneDrive/Desktop/vp/ргз/qml/Main.qml</file>
+    <file alias="qml/LoginPage.qml">C:/Users/david/OneDrive/Desktop/vp/ргз/qml/LoginPage.qml</file>
+    <file alias="qml/ClientPage.qml">C:/Users/david/OneDrive/Desktop/vp/ргз/qml/ClientPage.qml</file>
+    <file alias="qml/ManagerPage.qml">C:/Users/david/OneDrive/Desktop/vp/ргз/qml/ManagerPage.qml</file>
+    <file alias="qml/TourFormPage.qml">C:/Users/david/OneDrive/Desktop/vp/ргз/qml/TourFormPage.qml</file>
+    <file alias="qml/ReportsPage.qml">C:/Users/david/OneDrive/Desktop/vp/ргз/qml/ReportsPage.qml</file>
+  </qresource>
+</RCC>
+

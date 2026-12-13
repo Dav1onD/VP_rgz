@@ -1,0 +1,18 @@
+{
+    "classes": [
+        {
+            "className": "TourModel",
+            "lineNumber": 4,
+            "object": true,
+            "qualifiedClassName": "TourModel",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QAbstractListModel"
+                }
+            ]
+        }
+    ],
+    "inputFile": "tourmodel.h",
+    "outputRevision": 69
+}

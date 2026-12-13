@@ -1,0 +1,18 @@
+{
+    "classes": [
+        {
+            "className": "BookingModel",
+            "lineNumber": 4,
+            "object": true,
+            "qualifiedClassName": "BookingModel",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QAbstractListModel"
+                }
+            ]
+        }
+    ],
+    "inputFile": "bookingmodel.h",
+    "outputRevision": 69
+}

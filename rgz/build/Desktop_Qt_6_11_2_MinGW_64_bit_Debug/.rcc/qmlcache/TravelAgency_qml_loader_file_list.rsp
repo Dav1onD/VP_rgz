@@ -1,0 +1,10 @@
+--resource
+C:/Users/david/OneDrive/Desktop/vp/rgz/build/Desktop_Qt_6_11_2_MinGW_64_bit_Debug/.qt/rcc/qmake_TravelAgency.qrc
+--resource
+C:/Users/david/OneDrive/Desktop/vp/rgz/build/Desktop_Qt_6_11_2_MinGW_64_bit_Debug/.qt/rcc/TravelAgency_raw_qml_0.qrc
+/qt/qml/TravelAgency/qml/Main.qml
+/qt/qml/TravelAgency/qml/LoginPage.qml
+/qt/qml/TravelAgency/qml/ClientPage.qml
+/qt/qml/TravelAgency/qml/ManagerPage.qml
+/qt/qml/TravelAgency/qml/TourFormPage.qml
+/qt/qml/TravelAgency/qml/ReportsPage.qml

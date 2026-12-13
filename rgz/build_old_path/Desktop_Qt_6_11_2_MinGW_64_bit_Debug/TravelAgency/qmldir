@@ -1,0 +1,11 @@
+module TravelAgency
+typeinfo TravelAgency.qmltypes
+prefer :/qt/qml/TravelAgency/
+Main 1.0 qml/Main.qml
+LoginPage 1.0 qml/LoginPage.qml
+ClientPage 1.0 qml/ClientPage.qml
+ManagerPage 1.0 qml/ManagerPage.qml
+TourFormPage 1.0 qml/TourFormPage.qml
+ReportsPage 1.0 qml/ReportsPage.qml
+depends QtQuick
+

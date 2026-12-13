@@ -1,0 +1,14 @@
+-rootPath
+C:/Users/david/OneDrive/Desktop/vp/ргз
+-cmake-output
+-output-file
+C:/Users/david/OneDrive/Desktop/vp/ргз/build/Desktop_Qt_6_11_2_MinGW_64_bit_Debug/.qt/qml_imports/TravelAgency_conf.cmake
+-importPath
+C:/Users/david/OneDrive/Desktop/vp/ргз/build/Desktop_Qt_6_11_2_MinGW_64_bit_Debug
+-importPath
+C:/Users/david/OneDrive/Desktop/vp/ргз/build/Desktop_Qt_6_11_2_MinGW_64_bit_Debug/TravelAgency
+-importPath
+C:/Qt/6.11.2/mingw_64/qml
+-qrcFiles
+C:/Users/david/OneDrive/Desktop/vp/ргз/build/Desktop_Qt_6_11_2_MinGW_64_bit_Debug/.qt/rcc/qmake_TravelAgency.qrc
+C:/Users/david/OneDrive/Desktop/vp/ргз/build/Desktop_Qt_6_11_2_MinGW_64_bit_Debug/.qt/rcc/TravelAgency_raw_qml_0.qrc

@@ -1,0 +1,5 @@
+#include "tourmodel.h"
+TourModel::TourModel(QObject*p):QAbstractListModel(p){}int TourModel::rowCount(const QModelIndex&p)const{return p.isValid()?0:m_items.size();}
+QVariant TourModel::data(const QModelIndex&i,int r)const{if(!i.isValid()||i.row()<0||i.row()>=m_items.size())return{};const auto&t=m_items[i.row()];switch(r){case IdRole:return t.id();case DestinationRole:return t.destination();case StartDateRole:return t.startDate().toString("dd.MM.yyyy");case EndDateRole:return t.endDate().toString("dd.MM.yyyy");case PriceRole:return t.price();case CapacityRole:return t.capacity();case FreePlacesRole:return t.freePlaces();default:return{};}}
+QHash<int,QByteArray>TourModel::roleNames()const{return{{IdRole,"tourId"},{DestinationRole,"destination"},{StartDateRole,"startDate"},{EndDateRole,"endDate"},{PriceRole,"price"},{CapacityRole,"capacity"},{FreePlacesRole,"freePlaces"}};}
+QList<Tour>&TourModel::items(){return m_items;}const QList<Tour>&TourModel::items()const{return m_items;}void TourModel::reset(){beginResetModel();endResetModel();}

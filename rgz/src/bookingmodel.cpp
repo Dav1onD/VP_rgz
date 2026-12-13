@@ -1,0 +1,5 @@
+#include "bookingmodel.h"
+BookingModel::BookingModel(QObject*p):QAbstractListModel(p){}int BookingModel::rowCount(const QModelIndex&p)const{return p.isValid()?0:m_items.size();}
+QVariant BookingModel::data(const QModelIndex&i,int r)const{if(!i.isValid()||i.row()<0||i.row()>=m_items.size())return{};const auto&b=m_items[i.row()];switch(r){case IdRole:return b.id();case UserIdRole:return b.userId();case TourIdRole:return b.tourId();case ClientRole:return b.client();case DestinationRole:return b.destination();case AmountRole:return b.amount();case StatusRole:return b.status();case PaymentStatusRole:return b.paymentStatus();case DateRole:return b.date().toString("dd.MM.yyyy");default:return{};}}
+QHash<int,QByteArray>BookingModel::roleNames()const{return{{IdRole,"bookingId"},{UserIdRole,"userId"},{TourIdRole,"tourId"},{ClientRole,"client"},{DestinationRole,"destination"},{AmountRole,"amount"},{StatusRole,"status"},{PaymentStatusRole,"paymentStatus"},{DateRole,"bookingDate"}};}
+QList<Booking>&BookingModel::items(){return m_items;}const QList<Booking>&BookingModel::items()const{return m_items;}void BookingModel::reset(){beginResetModel();endResetModel();}
